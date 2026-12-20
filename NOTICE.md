@@ -16,3 +16,7 @@ not relicensed under the template code's MIT license. See
 [secondary image credits](assets/images/sections/SECONDARY-IMAGE-CREDITS.md)
 and the per-image provenance records for authors, sources, licenses, original
 hashes, and adaptations. The same attribution is browsable at `/image-credits/`.
+
+## Distribution provenance
+
+Vendored CSS retains the complete Core MIT license, SPDX attribution, version and namespaced provenance markers, byte-for-byte from the pinned Core distribution. First-party browser JavaScript carries its own complete MIT notice. The default layout exposes non-rendering design-system and Jekyll implementation metadata. These markers do not make network requests or collect telemetry. Preserve the license notices in redistributed substantial portions; third-party fonts and images retain their separate licenses. The standalone source archive continues to work without npm.
