@@ -19,6 +19,6 @@
     "@playwright/test": "1.64.1"
   },
   "dependencies": {
-    "@krigsvold/core": "3.0.0"
+    "@krigsvold/core": "3.0.2"
   }
 }
