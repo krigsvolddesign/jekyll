@@ -1,3 +1,29 @@
+/*! @krigsvold/core v3.0.2
+ * SPDX-FileCopyrightText: 2026 James P. Howard, II
+ * SPDX-License-Identifier: MIT
+ *
+ * MIT License
+ *
+ * Copyright (c) 2026 James P. Howard, II
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
 @font-face{font-family:Roboto;font-style:normal;font-display:swap;font-weight:400;src:url(../fonts/roboto-latin-400-normal.BqEyEoaF.woff2) format("woff2"),url(../fonts/roboto-latin-400-normal.D27F5sTu.woff) format("woff");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Roboto;font-style:italic;font-display:swap;font-weight:400;src:url(../fonts/roboto-latin-400-italic.CSuqwwKr.woff2) format("woff2"),url(../fonts/roboto-latin-400-italic.BpsFK_tr.woff) format("woff");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Roboto;font-style:normal;font-display:swap;font-weight:500;src:url(../fonts/roboto-latin-500-normal.7RbcRiD8.woff2) format("woff2"),url(../fonts/roboto-latin-500-normal.fsTFPL3E.woff) format("woff");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -12,3 +38,9 @@
 @font-face{font-family:Roboto Mono;font-style:italic;font-display:swap;font-weight:500;src:url(../fonts/roboto-mono-latin-500-italic.D-wAjtQg.woff2) format("woff2"),url(../fonts/roboto-mono-latin-500-italic.D6SF9iFo.woff) format("woff");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Roboto Mono;font-style:normal;font-display:swap;font-weight:700;src:url(../fonts/roboto-mono-latin-700-normal.foxDnrFi.woff2) format("woff2"),url(../fonts/roboto-mono-latin-700-normal.CHYrj1DZ.woff) format("woff");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Roboto Mono;font-style:italic;font-display:swap;font-weight:700;src:url(../fonts/roboto-mono-latin-700-italic.APUcH-iK.woff2) format("woff2"),url(../fonts/roboto-mono-latin-700-italic.BibL9KEE.woff) format("woff");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:where(html) {
+  --krigsvold-design-system: "Krigsvold";
+  --krigsvold-version: "3.0.2";
+  --krigsvold-license: "MIT";
+}
